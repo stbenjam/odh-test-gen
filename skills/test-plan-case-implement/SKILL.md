@@ -95,7 +95,7 @@ The script returns JSON with:
 - `repos_from_frontmatter` (repos from Jira components - highest priority)
 - `odh_test_context_path` (or null if not found)
 
-Extract values from the JSON result as needed for subsequent steps.
+Extract values from the JSON result for subsequent steps.
 
 #### 0.3 Handle odh-test-context if not found
 
@@ -135,7 +135,7 @@ If not found, ask to clone or specify path.
 
 #### 1.0 Load odh-test-context for code repository
 
-Call `load_repo_test_context(repo_name, odh_test_context_path)` from `scripts/utils/repo_utils.py`.
+Call `load_repo_test_context(repo_name, odh_test_context_path)` from `[scripts/utils/repo_utils.py](scripts/utils/repo_utils.py)`.
 
 The function:
 1. Checks for `<odh_test_context_path>/tests/<repo_name>.json`
@@ -150,7 +150,7 @@ If `test_context` exists, save it to `<feature_dir>/test_implementation_context.
 
 #### 1.0b Load downstream E2E repository context
 
-Call `load_repo_test_context('opendatahub-tests', odh_test_context_path)` from `scripts/utils/repo_utils.py`.
+Call `load_repo_test_context('opendatahub-tests', odh_test_context_path)` from `[scripts/utils/repo_utils.py](scripts/utils/repo_utils.py)`.
 
 The function returns: context dict or None
 
@@ -160,7 +160,7 @@ Set `downstream_context`:
 
 #### 1.1 Detect test framework
 
-Use `scripts/utils/repo_utils.py::get_framework(test_context)`:
+Use `[scripts/utils/repo_utils.py](scripts/utils/repo_utils.py)::get_framework(test_context)`:
 
 If `test_context` exists: returns `test_context['testing']['framework']`
 
