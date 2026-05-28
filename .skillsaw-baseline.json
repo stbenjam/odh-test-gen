@@ -1,0 +1,52 @@
+{
+  "version": "1",
+  "generated_by": "skillsaw 0.11.4",
+  "generated_at": "2026-05-28T21:46:49.599831+00:00",
+  "violations": [
+    {
+      "fingerprint": "0a918290f2839f93",
+      "rule_id": "context-budget",
+      "file_path": "skills/test-plan-create/SKILL.md",
+      "message": "Estimated 5,150 tokens exceeds skill warn limit of 3,000",
+      "severity": "warning",
+      "value": 5150,
+      "baseline_mode": "ceiling"
+    },
+    {
+      "fingerprint": "71b1ab7510c5c0fd",
+      "rule_id": "context-budget",
+      "file_path": "skills/test-plan-case-implement/SKILL.md",
+      "message": "Estimated 5,220 tokens exceeds skill warn limit of 3,000",
+      "severity": "warning",
+      "value": 5220,
+      "baseline_mode": "ceiling"
+    },
+    {
+      "fingerprint": "ea979b8d363f957e",
+      "rule_id": "context-budget",
+      "file_path": "skills/test-plan-publish/SKILL.md",
+      "message": "Estimated 4,738 tokens exceeds skill warn limit of 3,000",
+      "severity": "warning",
+      "value": 4738,
+      "baseline_mode": "ceiling"
+    },
+    {
+      "fingerprint": "c523721e519e5734",
+      "rule_id": "context-budget",
+      "file_path": "skills/test-plan-update/SKILL.md",
+      "message": "Estimated 3,328 tokens exceeds skill warn limit of 3,000",
+      "severity": "warning",
+      "value": 3328,
+      "baseline_mode": "ceiling"
+    },
+    {
+      "fingerprint": "b4d07df8c34a1a95",
+      "rule_id": "context-budget",
+      "file_path": "skills/test-plan-create-cases/SKILL.md",
+      "message": "Estimated 4,306 tokens exceeds skill warn limit of 3,000",
+      "severity": "warning",
+      "value": 4306,
+      "baseline_mode": "ceiling"
+    }
+  ]
+}

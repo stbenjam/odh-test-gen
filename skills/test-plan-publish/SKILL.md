@@ -168,7 +168,7 @@ fi
 2. **If `--repo` was provided in arguments**:
    - Validate it's not the skill repo:
      ```bash
-     if ! (cd $(git -C ${CLAUDE_SKILL_DIR} rev-parse --show-toplevel) && uv run python scripts/repo.py validate-remote "$provided_repo"); then
+     if ! (cd $(git -C ${CLAUDE_SKILL_DIR} rev-parse --show-toplevel) && uv run python [scripts/repo.py](scripts/repo.py) validate-remote "$provided_repo"); then
          echo "Suggested: opendatahub-io/opendatahub-test-plans"
          exit 1
      fi
@@ -184,7 +184,7 @@ fi
    - Check format (must be `owner/repo`)
    - **Validate not skill repo**:
      ```bash
-     if ! (cd $(git -C ${CLAUDE_SKILL_DIR} rev-parse --show-toplevel) && uv run python scripts/repo.py validate-remote "$target_repo"); then
+     if ! (cd $(git -C ${CLAUDE_SKILL_DIR} rev-parse --show-toplevel) && uv run python [scripts/repo.py](scripts/repo.py) validate-remote "$target_repo"); then
          echo "Please specify a different repository."
          # Ask again via AskUserQuestion
      fi
